@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "jane",
+    "name": "Jane D.",
+    "headline": "Product Designer",
+    "bio": "Designing calm, focused experiences.",
+    "template": "noir",
+    "projects": [
+      { "title": "Pulse", "description": "A habit builder for remote teams." },
+      { "title": "Plains", "description": "Minimalist finance dashboard." }
+    ],
+    "links": [
+      { "label": "Email", "url": "mailto:jane@example.com" },
+      { "label": "Portfolio", "url": "https://example.com" }
+    ]
+  },
+  {
+    "slug": "omar",
+    "name": "Omar K.",
+    "headline": "Full‑Stack Engineer",
+    "bio": "I build systems that don’t flinch.",
+    "template": "paper",
+    "projects": [
+      { "title": "Relay", "description": "Event‑driven ledger service." },
+      { "title": "Spire", "description": "Observability for small teams." }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com" },
+      { "label": "LinkedIn", "url": "https://linkedin.com" }
+    ]
+  }
+]
